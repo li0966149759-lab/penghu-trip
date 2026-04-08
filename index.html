@@ -1,0 +1,447 @@
+!DOCTYPE html
+html lang=zh-TW
+head
+    meta charset=UTF-8
+    meta name=viewport content=width=device-width, initial-scale=1.0
+    title澎湖蔚藍之旅｜3天2夜精華遊title
+    script src=httpscdn.tailwindcss.comscript
+    link href=httpsfonts.googleapis.comcss2family=Noto+Sans+TCwght@400;500;700;900&display=swap rel=stylesheet
+    style
+        body { font-family 'Noto Sans TC', sans-serif; }
+        .fade-in { animation fadeIn 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+        @keyframes fadeIn {
+            from { opacity 0; transform translateY(10px); }
+            to { opacity 1; transform translateY(0); }
+        }
+        .hide-scrollbar-webkit-scrollbar { display none; }
+        .hide-scrollbar { -ms-overflow-style none; scrollbar-width none; }
+        .glass-card {
+            background rgba(255, 255, 255, 0.85);
+            backdrop-filter blur(12px);
+            -webkit-backdrop-filter blur(12px);
+            border 1px solid rgba(255, 255, 255, 0.5);
+        }
+    style
+head
+body class=bg-slate-50 antialiased text-slate-800 pb-20
+
+    !-- Hero Section (首圖視覺區) --
+    header class=relative h-[60vh] min-h-[400px] flex items-center justify-center overflow-hidden rounded-b-[2.5rem] shadow-2xl
+        !-- 背景圖 (使用 Unsplash 示意圖) --
+        div class=absolute inset-0 bg-[url('httpsimages.unsplash.comphoto-1540202404-b711142274caq=80&w=2000&auto=format&fit=crop')] bg-cover bg-center transform hoverscale-105 transition-transform duration-1000div
+        !-- 漸層遮罩 --
+        div class=absolute inset-0 bg-gradient-to-t from-cyan-90080 via-blue-90040 to-transparentdiv
+        
+        div class=relative z-10 text-center px-4 max-w-4xl mx-auto mt-12
+            span class=inline-block py-1 px-3 rounded-full bg-cyan-50020 border border-cyan-30050 text-cyan-100 text-sm font-medium tracking-widest mb-4 backdrop-blur-sm
+                PENGHU TRAVEL GUIDE
+            span
+            h1 class=text-4xl mdtext-6xl font-black text-white mb-4 tracking-tight drop-shadow-lg
+                澎湖蔚藍之旅
+            h1
+            p class=text-lg mdtext-xl text-cyan-50 font-medium mb-8 drop-shadow-md
+                3天2夜 汽車代步・南環優質住宿・離島石滬絕景
+            p
+            
+            div class=flex flex-wrap justify-center gap-3
+                span class=glass-card px-4 py-2 rounded-2xl text-sm font-bold text-cyan-900 flex items-center shadow-lg
+                    🚗 全程開車
+                span
+                span class=glass-card px-4 py-2 rounded-2xl text-sm font-bold text-cyan-900 flex items-center shadow-lg
+                    🚢 1200 到  1600 離
+                span
+                span class=glass-card px-4 py-2 rounded-2xl text-sm font-bold text-cyan-900 flex items-center shadow-lg
+                    🏠 發呆民宿
+                span
+            div
+        div
+    header
+
+    main class=max-w-4xl mx-auto px-4 -mt-10 relative z-20
+        
+        !-- 天數切換導覽列 --
+        nav class=flex space-x-2 bg-white90 backdrop-blur-md p-2 rounded-2xl shadow-xl mb-10 overflow-x-auto hide-scrollbar border border-slate-100
+            button onclick=showDay(1) id=tab-1 class=flex-1 py-3 px-6 rounded-xl font-bold text-sm mdtext-base whitespace-nowrap transition-all duration-300 bg-cyan-600 text-white shadow-md transform hover-translate-y-0.5
+                Day 1 ｜ 南環海岸
+            button
+            button onclick=showDay(2) id=tab-2 class=flex-1 py-3 px-6 rounded-xl font-bold text-sm mdtext-base whitespace-nowrap transition-all duration-300 text-slate-500 hoverbg-slate-100 hovertext-cyan-700
+                Day 2 ｜ 七美跳島
+            button
+            button onclick=showDay(3) id=tab-3 class=flex-1 py-3 px-6 rounded-xl font-bold text-sm mdtext-base whitespace-nowrap transition-all duration-300 text-slate-500 hoverbg-slate-100 hovertext-cyan-700
+                Day 3 ｜ 北環絕景
+            button
+        nav
+
+        !-- 行程內容區塊 --
+        div class=space-y-6
+            
+            !-- ====== 第一天 ====== --
+            section id=content-1 class=fade-in block
+                div class=text-center mb-10
+                    h2 class=text-3xl font-black text-slate-800南環海岸線與港都夜色h2
+                    div class=w-16 h-1 bg-cyan-500 mx-auto mt-4 rounded-fulldiv
+                div
+
+                div class=space-y-6
+                    !-- 行程卡片 1 --
+                    div class=bg-white rounded-3xl shadow-sm hovershadow-xl transition-shadow duration-300 overflow-hidden border border-slate-100 flex flex-col mdflex-row group
+                        div class=mdw-13 h-48 mdh-auto bg-[url('httpsimages.unsplash.comphoto-1555396273-367ea4eb4db5q=80&w=1000&auto=format&fit=crop')] bg-cover bg-center group-hoverscale-105 transition-transform duration-500div
+                        div class=p-6 mdp-8 mdw-23 flex flex-col justify-center
+                            div class=flex items-center gap-2 mb-2
+                                span class=bg-cyan-100 text-cyan-800 text-xs font-bold px-3 py-1 rounded-full1200 - 1330span
+                            div
+                            h3 class=text-2xl font-bold text-slate-800 mb-3抵達馬公港與午餐h3
+                            p class=text-slate-600 leading-relaxed下船後由租車公司接送領車(汽車)。午餐推薦前往市區享用「馬路益燒肉飯」或「讚哥麵攤」，品嚐在地好滋味。p
+                        div
+                    div
+
+                    !-- 行程卡片 2 --
+                    div class=bg-white rounded-3xl shadow-sm hovershadow-xl transition-shadow duration-300 overflow-hidden border border-slate-100 flex flex-col mdflex-row-reverse group
+                        div class=mdw-13 h-48 mdh-auto bg-[url('httpsimages.unsplash.comphoto-1499793983690-e29da59ef1c2q=80&w=1000&auto=format&fit=crop')] bg-cover bg-center group-hoverscale-105 transition-transform duration-500div
+                        div class=p-6 mdp-8 mdw-23 flex flex-col justify-center
+                            div class=flex items-center gap-2 mb-2
+                                span class=bg-cyan-100 text-cyan-800 text-xs font-bold px-3 py-1 rounded-full1400 - 1530span
+                            div
+                            h3 class=text-2xl font-bold text-slate-800 mb-3優雅入住 南環民宿h3
+                            p class=text-slate-600 leading-relaxed mb-4前往位於南環（山水沙灘附近）的發呆民宿放置行李，稍微休息，躲避正午的熱帶烈日。p
+                            div class=flex gap-2span class=text-sm font-medium bg-slate-100 text-slate-600 px-3 py-1 rounded-lg📍 發呆民宿spandiv
+                        div
+                    div
+
+                    !-- 行程卡片 3 --
+                    div class=bg-white rounded-3xl shadow-sm hovershadow-xl transition-shadow duration-300 overflow-hidden border border-slate-100 flex flex-col mdflex-row group
+                        div class=mdw-13 h-48 mdh-auto bg-[url('httpsimages.unsplash.comphoto-1507525428034-b723cf961d3eq=80&w=1000&auto=format&fit=crop')] bg-cover bg-center group-hoverscale-105 transition-transform duration-500div
+                        div class=p-6 mdp-8 mdw-23 flex flex-col justify-center
+                            div class=flex items-center gap-2 mb-2
+                                span class=bg-cyan-100 text-cyan-800 text-xs font-bold px-3 py-1 rounded-full1530 - 1800span
+                            div
+                            h3 class=text-2xl font-bold text-slate-800 mb-3南環線純景點開車遊h3
+                            p class=text-slate-600 leading-relaxed mb-4開車輕鬆跑點，享受南環的特殊地形，傍晚時分在山水沙灘欣賞絕美夕陽。p
+                            div class=flex flex-wrap gap-2
+                                span class=text-sm font-medium bg-slate-100 text-slate-600 px-3 py-1 rounded-lg📍 風櫃洞span
+                                span class=text-sm font-medium bg-slate-100 text-slate-600 px-3 py-1 rounded-lg📍 蛇頭山span
+                                span class=text-sm font-medium bg-slate-100 text-slate-600 px-3 py-1 rounded-lg📍 山水沙灘span
+                            div
+                        div
+                    div
+
+                    !-- 行程卡片 4 (AI 美食功能) --
+                    div class=bg-white rounded-3xl shadow-sm hovershadow-xl transition-shadow duration-300 overflow-hidden border border-slate-100 flex flex-col mdflex-row-reverse group relative
+                        div class=mdw-13 h-48 mdh-auto bg-[url('httpsimages.unsplash.comphoto-1525059696034-4967a8e1dca2q=80&w=1000&auto=format&fit=crop')] bg-cover bg-center group-hoverscale-105 transition-transform duration-500div
+                        div class=p-6 mdp-8 mdw-23 flex flex-col justify-center relative
+                            div class=flex items-center gap-2 mb-2
+                                span class=bg-cyan-100 text-cyan-800 text-xs font-bold px-3 py-1 rounded-full1900 - 2100span
+                            div
+                            h3 class=text-2xl font-bold text-slate-800 mb-3市區晚餐與老街夜遊h3
+                            p class=text-slate-600 leading-relaxed mb-4開車回市區漫步古蹟區。買份藥膳蛋或仙人掌冰當作散步甜點。p
+                            div class=flex flex-wrap gap-2 mb-6
+                                span class=text-sm font-medium bg-slate-100 text-slate-600 px-3 py-1 rounded-lg📍 中央老街span
+                                span class=text-sm font-medium bg-slate-100 text-slate-600 px-3 py-1 rounded-lg📍 天后宮span
+                            div
+                            
+                            !-- AI Inline Feature --
+                            div class=bg-gradient-to-r from-purple-50 to-indigo-50 rounded-2xl p-5 border border-purple-100
+                                div class=flex items-center justify-between
+                                    span class=text-purple-800 font-bold flex items-center gap-2
+                                        svg class=w-5 h-5 text-purple-500 fill=currentColor viewBox=0 0 24 24path d=M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Zsvg
+                                        不知吃什麼？讓 AI 幫你找
+                                    span
+                                    button onclick=generateFoodReco(event, 'day1-food-reco', '馬公市區中央老街附近', '晚餐與在地小吃') class=bg-purple-600 hoverbg-purple-700 text-white text-sm px-4 py-2 rounded-full transition-colors shadow-md flex items-center gap-2
+                                        生成隱藏美食
+                                    button
+                                div
+                                div id=day1-food-reco class=hidden mt-4 pt-4 border-t border-purple-20050 text-sm text-purple-900 leading-relaxeddiv
+                            div
+                        div
+                    div
+                div
+            section
+
+            !-- ====== 第二天 ====== --
+            section id=content-2 class=fade-in hidden
+                div class=text-center mb-10
+                    h2 class=text-3xl font-black text-slate-800七美跳島與眷村風情h2
+                    div class=w-16 h-1 bg-cyan-500 mx-auto mt-4 rounded-fulldiv
+                div
+
+                div class=space-y-6
+                    div class=bg-white rounded-3xl shadow-sm hovershadow-xl transition-shadow duration-300 overflow-hidden border border-slate-100 flex flex-col mdflex-row group
+                        div class=mdw-13 h-48 mdh-auto bg-[url('httpsimages.unsplash.comphoto-1559128010-7c1ad6e1b6a5q=80&w=1000&auto=format&fit=crop')] bg-cover bg-center group-hoverscale-105 transition-transform duration-500div
+                        div class=p-6 mdp-8 mdw-23 flex flex-col justify-center
+                            div class=flex items-center gap-2 mb-2
+                                span class=bg-cyan-100 text-cyan-800 text-xs font-bold px-3 py-1 rounded-full0800 - 1500span
+                            div
+                            h3 class=text-2xl font-bold text-slate-800 mb-3七美島跳島 (純景點)h3
+                            p class=text-slate-600 leading-relaxed mb-4前往南海遊客中心搭船。抵達七美後轉乘島上交通，進行深度的純陸地巡禮，尋找最浪漫的雙心石滬。p
+                            div class=flex flex-wrap gap-2
+                                span class=text-sm font-medium bg-slate-100 text-slate-600 px-3 py-1 rounded-lg📍 雙心石滬span
+                                span class=text-sm font-medium bg-slate-100 text-slate-600 px-3 py-1 rounded-lg📍 小台灣span
+                                span class=text-sm font-medium bg-slate-100 text-slate-600 px-3 py-1 rounded-lg📍 大獅風景區span
+                            div
+                        div
+                    div
+
+                    div class=bg-white rounded-3xl shadow-sm hovershadow-xl transition-shadow duration-300 overflow-hidden border border-slate-100 flex flex-col mdflex-row-reverse group
+                        div class=mdw-13 h-48 mdh-auto bg-[url('httpsimages.unsplash.comphoto-1549474751-b0b1d830b56dq=80&w=1000&auto=format&fit=crop')] bg-cover bg-center group-hoverscale-105 transition-transform duration-500div
+                        div class=p-6 mdp-8 mdw-23 flex flex-col justify-center
+                            div class=flex items-center gap-2 mb-2
+                                span class=bg-cyan-100 text-cyan-800 text-xs font-bold px-3 py-1 rounded-full1530 - 1730span
+                            div
+                            h3 class=text-2xl font-bold text-slate-800 mb-3眷村文化文青漫步h3
+                            p class=text-slate-600 leading-relaxed mb-4回到馬公市區，走訪老眷村活化的復古風情園區，充滿文創小店與故事館，非常適合拍照打卡。p
+                            div class=flex flex-wrap gap-2
+                                span class=text-sm font-medium bg-slate-100 text-slate-600 px-3 py-1 rounded-lg📍 篤行十村span
+                            div
+                        div
+                    div
+
+                    div class=bg-white rounded-3xl shadow-sm hovershadow-xl transition-shadow duration-300 overflow-hidden border border-slate-100 flex flex-col mdflex-row group relative
+                        div class=mdw-13 h-48 mdh-auto bg-[url('httpsimages.unsplash.comphoto-1565557623262-b51c2513a641q=80&w=1000&auto=format&fit=crop')] bg-cover bg-center group-hoverscale-105 transition-transform duration-500div
+                        div class=p-6 mdp-8 mdw-23 flex flex-col justify-center
+                            div class=flex items-center gap-2 mb-2
+                                span class=bg-cyan-100 text-cyan-800 text-xs font-bold px-3 py-1 rounded-full1830 - 2030span
+                            div
+                            h3 class=text-2xl font-bold text-slate-800 mb-3澎湖在地海鮮饗宴h3
+                            p class=text-slate-600 leading-relaxed mb-6晚餐推薦「阿東海鮮」或「來福海鮮」。必點：澎湖絲瓜、紅娘魚、石巨米粉。p
+                            
+                            !-- AI Inline Feature --
+                            div class=bg-gradient-to-r from-purple-50 to-indigo-50 rounded-2xl p-5 border border-purple-100
+                                div class=flex items-center justify-between
+                                    span class=text-purple-800 font-bold flex items-center gap-2
+                                        svg class=w-5 h-5 text-purple-500 fill=currentColor viewBox=0 0 24 24path d=M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Zsvg
+                                        想吃特別的海產？
+                                    span
+                                    button onclick=generateFoodReco(event, 'day2-food-reco', '馬公市區', '無菜單海鮮或在地私房海產店') class=bg-purple-600 hoverbg-purple-700 text-white text-sm px-4 py-2 rounded-full transition-colors shadow-md
+                                        問 AI 推薦
+                                    button
+                                div
+                                div id=day2-food-reco class=hidden mt-4 pt-4 border-t border-purple-20050 text-sm text-purple-900 leading-relaxeddiv
+                            div
+                        div
+                    div
+                div
+            section
+
+            !-- ====== 第三天 ====== --
+            section id=content-3 class=fade-in hidden
+                div class=text-center mb-10
+                    h2 class=text-3xl font-black text-slate-800北環壯闊地景與返程h2
+                    div class=w-16 h-1 bg-cyan-500 mx-auto mt-4 rounded-fulldiv
+                div
+
+                div class=space-y-6
+                    div class=bg-white rounded-3xl shadow-sm hovershadow-xl transition-shadow duration-300 overflow-hidden border border-slate-100 flex flex-col mdflex-row group
+                        div class=mdw-13 h-48 mdh-auto bg-[url('httpsimages.unsplash.comphoto-1505322022379-7c3353ee6291q=80&w=1000&auto=format&fit=crop')] bg-cover bg-center group-hoverscale-105 transition-transform duration-500div
+                        div class=p-6 mdp-8 mdw-23 flex flex-col justify-center
+                            div class=flex items-center gap-2 mb-2
+                                span class=bg-cyan-100 text-cyan-800 text-xs font-bold px-3 py-1 rounded-full0830 - 1230span
+                            div
+                            h3 class=text-2xl font-bold text-slate-800 mb-3北環深度巡禮 (開車)h3
+                            p class=text-slate-600 leading-relaxed mb-4沿著縣道 203 一路向西，飽覽澎湖最經典的北環地景，見證玄武岩的壯麗。p
+                            div class=flex flex-wrap gap-2
+                                span class=text-sm font-medium bg-slate-100 text-slate-600 px-3 py-1 rounded-lg📍 跨海大橋span
+                                span class=text-sm font-medium bg-slate-100 text-slate-600 px-3 py-1 rounded-lg📍 二崁聚落span
+                                span class=text-sm font-medium bg-slate-100 text-slate-600 px-3 py-1 rounded-lg📍 大菓葉玄武岩span
+                            div
+                        div
+                    div
+
+                    div class=bg-white rounded-3xl shadow-sm hovershadow-xl transition-shadow duration-300 overflow-hidden border border-slate-100 flex flex-col mdflex-row-reverse group
+                        div class=mdw-13 h-48 mdh-auto bg-[url('httpsimages.unsplash.comphoto-1607082348824-0a96f2a4b9daq=80&w=1000&auto=format&fit=crop')] bg-cover bg-center group-hoverscale-105 transition-transform duration-500div
+                        div class=p-6 mdp-8 mdw-23 flex flex-col justify-center
+                            div class=flex items-center gap-2 mb-2
+                                span class=bg-cyan-100 text-cyan-800 text-xs font-bold px-3 py-1 rounded-full1230 - 1500span
+                            div
+                            h3 class=text-2xl font-bold text-slate-800 mb-3午餐、伴手禮與休息h3
+                            p class=text-slate-600 leading-relaxed mb-4返回市區用餐並採買：黑糖糕、干貝醬、花生酥等，買完直接放車上超方便。最後可至 Pier 3 三號港免稅店吹冷氣休息。p
+                        div
+                    div
+
+                    div class=bg-gradient-to-br from-cyan-600 to-blue-700 rounded-3xl shadow-lg p-8 text-center text-white
+                        div class=text-4xl mb-4⛴️div
+                        h3 class=text-2xl font-bold mb-21500 - 1600 賦歸h3
+                        p class=text-cyan-100租車公司還車，接送至碼頭。搭乘 1600 船班離開澎湖，結束美好旅程。p
+                    div
+                div
+            section
+
+        div
+    main
+
+    !-- 頁尾 --
+    footer class=mt-20 border-t border-slate-200 pt-8 pb-12 text-center text-slate-400 text-sm
+        p class=font-mediumDesigned with ❤️ for your perfect Penghu trip.p
+    footer
+
+    !-- AI Chatbot UI (Floating Widget) --
+    button id=ai-chat-btn class=fixed bottom-6 right-6 bg-slate-900 text-white rounded-full p-4 shadow-2xl hovershadow-cyan-50050 hoverbg-black transform hover-translate-y-1 transition-all duration-300 z-50 flex items-center justify-center group
+        svg class=w-6 h-6 text-cyan-400 group-hoveranimate-spin fill=none stroke=currentColor viewBox=0 0 24 24path stroke-linecap=round stroke-linejoin=round stroke-width=2 d=M13 10V3L4 14h7v7l9-11h-7zpathsvg
+        span class=ml-2 font-bold hidden mdblockAI 旅遊嚮導span
+    button
+
+    div id=ai-chat-panel class=fixed bottom-24 right-6 w-[90vw] mdw-[400px] bg-white rounded-[2rem] shadow-2xl border border-slate-100 hidden flex-col overflow-hidden z-50 transition-all duration-300 origin-bottom-right
+        div class=bg-slate-900 p-5 text-white flex justify-between items-center relative overflow-hidden
+            div class=absolute inset-0 bg-gradient-to-r from-cyan-50020 to-transparentdiv
+            div class=relative z-10 flex items-center gap-3
+                div class=w-10 h-10 bg-cyan-500 rounded-full flex items-center justify-center text-xl shadow-inner🤖div
+                div
+                    h3 class=font-bold tracking-wide在地 AI 嚮導h3
+                    p class=text-xs text-cyan-300目前在線・熟知澎湖大小事p
+                div
+            div
+            button id=close-chat-btn class=relative z-10 w-8 h-8 flex items-center justify-center bg-white10 hoverbg-white20 rounded-full transition-colors✕button
+        div
+        div id=chat-messages class=p-5 h-80 overflow-y-auto flex flex-col gap-4 bg-slate-50 text-sm hide-scrollbar
+            div class=self-start bg-white border border-slate-200 rounded-2xl rounded-tl-sm px-5 py-3 text-slate-700 shadow-sm max-w-[85%] leading-relaxed
+                哈囉！我是您的專屬 AI 嚮導。關於這份 3天2夜 的行程，有什麼想問的嗎？例如：「這季節適合去哪玩？」、「推薦買什麼名產？」
+            div
+        div
+        div class=p-4 bg-white border-t border-slate-100 flex gap-2
+            input type=text id=chat-input placeholder=輸入您的問題... class=flex-1 bg-slate-100 border-transparent rounded-full px-5 py-3 text-sm focusoutline-none focusbg-white focusborder-cyan-500 focusring-2 focusring-cyan-200 transition-all
+            button id=send-chat-btn class=bg-cyan-600 text-white rounded-full w-11 h-11 flex items-center justify-center hoverbg-cyan-700 focusoutline-none transition-colors shadow-md
+                svg class=w-5 h-5 ml-1 fill=none stroke=currentColor viewBox=0 0 24 24path stroke-linecap=round stroke-linejoin=round stroke-width=2 d=M12 19l9 2-9-18-9 18 9-2zm0 0v-8pathsvg
+            button
+        div
+    div
+
+    !-- JavaScript 邏輯 --
+    script
+         === 天數切換邏輯 ===
+        function showDay(dayIndex) {
+            for(let i=1; i=3; i++) {
+                const tab = document.getElementById('tab-'+i);
+                const content = document.getElementById('content-'+i);
+                if (tab) tab.className = flex-1 py-3 px-6 rounded-xl font-bold text-sm mdtext-base whitespace-nowrap transition-all duration-300 text-slate-500 hoverbg-slate-100 hovertext-cyan-700;
+                if (content) {
+                    content.classList.add('hidden');
+                    content.classList.remove('block');
+                }
+            }
+            const selectedTab = document.getElementById('tab-'+dayIndex);
+            const selectedContent = document.getElementById('content-'+dayIndex);
+            if (selectedTab) selectedTab.className = flex-1 py-3 px-6 rounded-xl font-bold text-sm mdtext-base whitespace-nowrap transition-all duration-300 bg-cyan-600 text-white shadow-md transform hover-translate-y-0.5;
+            if (selectedContent) {
+                selectedContent.classList.remove('hidden');
+                selectedContent.classList.add('block');
+            }
+        }
+
+         === Gemini API 整合邏輯 ===
+        const apiKey = ;  Runtime 自動注入
+
+        async function fetchGeminiWithRetry(prompt, systemInstruction) {
+            const url = `httpsgenerativelanguage.googleapis.comv1betamodelsgemini-2.5-flash-preview-09-2025generateContentkey=${apiKey}`;
+            const payload = {
+                contents [{ parts [{ text prompt }] }],
+                systemInstruction { parts [{ text systemInstruction }] }
+            };
+            const delays = [1000, 2000, 4000, 8000, 16000];
+            let lastError = null;
+            
+            for (let i = 0; i  6; i++) {
+                try {
+                    const response = await fetch(url, {
+                        method 'POST',
+                        headers { 'Content-Type' 'applicationjson' },
+                        body JSON.stringify(payload)
+                    });
+                    if (!response.ok) throw new Error(`HTTP 錯誤! 狀態碼 ${response.status}`);
+                    const data = await response.json();
+                    return data.candidates.[0].content.parts.[0].text  抱歉，我目前無法提供建議。;
+                } catch (error) {
+                    lastError = error;
+                    if (i  5) await new Promise(res = setTimeout(res, delays[i]));
+                }
+            }
+            return ⚠️ 系統繁忙中，無法連線至 AI 導遊，請稍後再試。;
+        }
+
+        function formatMarkdown(text) {
+            return text
+                .replace((.)g, 'strong class=text-cyan-700$1strong')
+                .replace((.)g, 'em class=text-cyan-600$1em')
+                .replace(ng, 'br');
+        }
+
+         功能 1：Inline 景點美食擴充推薦
+        async function generateFoodReco(event, elementId, location, type) {
+            const btn = event.currentTarget;
+            const container = document.getElementById(elementId);
+            
+            btn.disabled = true;
+            btn.innerHTML = `span class=animate-pulse flex items-center gap-2svg class=w-4 h-4 animate-spin fill=none stroke=currentColor viewBox=0 0 24 24path stroke-linecap=round stroke-linejoin=round stroke-width=2 d=M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15pathsvg 尋找中...span`;
+            btn.classList.add('opacity-70', 'cursor-not-allowed');
+            container.classList.remove('hidden');
+            container.innerHTML = `span class=animate-pulse text-purple-500正在為您探索 ${location} 的 ${type} 推薦...span`;
+
+            const systemInst = 你是在地澎湖美食達人。請用繁體中文，以熱情、簡短的語氣，推薦 2 個符合條件的在地店家。請加上一個對應的 Emoji。不要超過 100 字。;
+            const prompt = `請推薦「${location}」附近的「${type}」，要是內行人才知道的店！`;
+
+            const text = await fetchGeminiWithRetry(prompt, systemInst);
+            container.innerHTML = formatMarkdown(text);
+            btn.style.display = 'none';
+        }
+
+         功能 2：浮動式 AI 導遊對話框
+        const chatBtn = document.getElementById('ai-chat-btn');
+        const chatPanel = document.getElementById('ai-chat-panel');
+        const closeChatBtn = document.getElementById('close-chat-btn');
+        const sendChatBtn = document.getElementById('send-chat-btn');
+        const chatInput = document.getElementById('chat-input');
+        const chatMessages = document.getElementById('chat-messages');
+
+        function toggleChat() {
+            chatPanel.classList.toggle('hidden');
+            chatPanel.classList.toggle('flex');
+            if (!chatPanel.classList.contains('hidden')) chatInput.focus();
+        }
+        chatBtn.addEventListener('click', toggleChat);
+        closeChatBtn.addEventListener('click', toggleChat);
+
+        function appendMessage(sender, text, isMarkdown = false) {
+            const msgDiv = document.createElement('div');
+            const innerText = isMarkdown  formatMarkdown(text)  text;
+            
+            if (sender === 'user') {
+                msgDiv.className = self-end bg-cyan-600 text-white rounded-2xl rounded-tr-sm px-5 py-3 shadow-sm max-w-[85%] break-words;
+                msgDiv.textContent = text;
+            } else {
+                msgDiv.className = self-start bg-white border border-slate-200 rounded-2xl rounded-tl-sm px-5 py-3 text-slate-700 shadow-sm max-w-[85%] break-words leading-relaxed;
+                msgDiv.innerHTML = innerText;
+            }
+            chatMessages.appendChild(msgDiv);
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+            return msgDiv;
+        }
+
+        async function handleSend() {
+            const text = chatInput.value.trim();
+            if (!text) return;
+
+            appendMessage('user', text);
+            chatInput.value = '';
+            chatInput.disabled = true;
+            sendChatBtn.disabled = true;
+            sendChatBtn.classList.add('opacity-50');
+
+            const loadingMsg = appendMessage('bot', 'span class=animate-pulse flex items-center gap-2思考中 span class=text-xl🌊spanspan', true);
+
+            const systemInst = `你是一位熱情且專業的澎湖在地嚮導。使用者目前正在看一份宛如旅遊雜誌般的高質感『澎湖 3天2夜』行程表。請根據行程背景回答問題，語氣親切有禮，請一律使用繁體中文，排版清晰。`;
+            const responseText = await fetchGeminiWithRetry(text, systemInst);
+
+            loadingMsg.innerHTML = formatMarkdown(responseText);
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+            
+            chatInput.disabled = false;
+            sendChatBtn.disabled = false;
+            sendChatBtn.classList.remove('opacity-50');
+            chatInput.focus();
+        }
+
+        sendChatBtn.addEventListener('click', handleSend);
+        chatInput.addEventListener('keypress', (e) = {
+            if (e.key === 'Enter') handleSend();
+        });
+    script
+body
+html
